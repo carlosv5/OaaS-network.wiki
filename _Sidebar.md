@@ -5,4 +5,6 @@
 
 3. [[Installation]] 
 
-4. [[References]] 
+4. [[User guide]] 
+
+5. [[References]] 
