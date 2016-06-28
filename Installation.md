@@ -2,22 +2,24 @@
 ***
 To install OaaS:
 
-1. Download code from git repository:
+1. OpenNOP-SoloWAN must be installed in network node. [[Follow installation guide of SoloWan's project|https://github.com/centeropenmiddleware/solowan/wiki/Installation%20SourceCode]]
+
+2. Download code from git repository:
 
         git clone https://github.com/carlosv5/OaaS-network
 
-2. Add OaaS service plugin in controller node (/etc/neutron/neutron.conf):
+3. Add OaaS service plugin in controller node (/etc/neutron/neutron.conf):
 
         service_plugins = other_services,optimizer
 
-3. Add OaaS service plugin in network node (/etc/neutron/neutron.conf):
+4. Add OaaS service plugin in network node (/etc/neutron/neutron.conf):
 
         service_plugins = other_services,neutron_oaas.services.optimizer.oaas_plugin.OptimizerPlugin
 
-4. Install the optimizer files:
+5. Install the optimizer files:
 
         python script.py -n NODE -i [-r INSTALLPATH]
 
-5. Change Openstack files to add OaaS:
+6. Change Openstack files to add OaaS:
 
         python script.py -n NODE 
