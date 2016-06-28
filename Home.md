@@ -17,3 +17,5 @@ This wiki includes the documentation of the project. The table of contents is th
 5. [[User guide]] 
 
 6. [[References]] 
+
+This is a project developed by Carlos Vega García for his final degree project at UPM.
