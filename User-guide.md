@@ -20,7 +20,7 @@ It works like FWaaS. It adds traffic optimization rules supported by SoloWan sof
 5. Optimizer in active state
 
 ![](https://github.com/carlosv5/OaaS-network/blob/master/img_wiki/guia5.png)
-
+***
 ##Command Line:
 These are the CLI commands of OaaS:
 
