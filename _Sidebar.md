@@ -5,6 +5,8 @@
 
 3. [[Installation]] 
 
-4. [[User guide]] 
+4. [[Optimization parameters]] 
 
-5. [[References]] 
+5. [[User guide]] 
+
+6. [[References]] 
