@@ -26,34 +26,34 @@ These are the CLI commands of OaaS:
 
 * `   optimizer-create`                  Create a optimizer.
 
-`   optimizer-delete`                  Delete a given optimizer.
+* `   optimizer-delete`                  Delete a given optimizer.
 
-`   optimizer-list`                    List optimizers that belong to a given tenant.
+* `   optimizer-list`                    List optimizers that belong to a given tenant.
 
-`   optimizer-policy-create`           Create a optimizer policy.
+* `   optimizer-policy-create`           Create a optimizer policy.
 
-`   optimizer-policy-delete`           Delete a given optimizer policy.
+* `   optimizer-policy-delete`           Delete a given optimizer policy.
 
-`   optimizer-policy-insert-rule`      Insert a rule into a given optimizer policy.
+* `   optimizer-policy-insert-rule`      Insert a rule into a given optimizer policy.
 
-`   optimizer-policy-list`             List optimizer policies that belong to a given tenant.
+* `   optimizer-policy-list`             List optimizer policies that belong to a given tenant.
 
-`   optimizer-policy-remove-rule`      Remove a rule from a given optimizer policy.
+* `   optimizer-policy-remove-rule`      Remove a rule from a given optimizer policy.
 
-`   optimizer-policy-show`             Show information of a given optimizer policy.
+* `   optimizer-policy-show`             Show information of a given optimizer policy.
 
-`   optimizer-policy-update`           Update a given optimizer policy.
+* `   optimizer-policy-update`           Update a given optimizer policy.
 
-`   optimizer-rule-create`             Create a optimizer rule.
+* `   optimizer-rule-create`             Create a optimizer rule.
 
-`   optimizer-rule-delete`             Delete a given optimizer rule.
+* `   optimizer-rule-delete`             Delete a given optimizer rule.
 
-`   optimizer-rule-list`               List optimizer rules that belong to a given tenant.
+* `   optimizer-rule-list`               List optimizer rules that belong to a given tenant.
 
-`   optimizer-rule-show`               Show information of a given optimizer rule.
+* `   optimizer-rule-show`               Show information of a given optimizer rule.
 
-`   optimizer-rule-update`             Update a given optimizer rule.
+* `   optimizer-rule-update`             Update a given optimizer rule.
 
-`   optimizer-show`                    Show information of a given optimizer.
+* `   optimizer-show`                    Show information of a given optimizer.
 
-`   >optimizer-update`                  Update a given optimizer.
+* `   >optimizer-update`                  Update a given optimizer.
