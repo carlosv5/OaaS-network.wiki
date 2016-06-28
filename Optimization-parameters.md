@@ -1,14 +1,14 @@
 #Optimization parameters
 ***
-OaaS adds some parameters to FWaaS existing ones. This parameters are SoloWan configuration parameters. They have been added in order to provide the user with an easy way to change them. 
+OaaS adds to the FWaaS some parameters to the existing ones. These are SoloWan configuration parameters. They have been added in order to provide the user with an easy way to modify them. 
 These parameters are:
-* **solowan**: defines the state of optimization process. 
+* **solowan**: it defines the state of optimization process. 
       * True
       * False
 
-* **localid**: gives an identifier to an optimizer. It is an IP used to add the accelerator ID into the compressed packets.
+* **localid**: it gives an identifier to an optimizer. It is an IP used to add the accelerator ID into the compressed packets.
 
-* **action**: set the action to do.
+* **action**: it sets the action to be done.
       * optimization
       * deduplication
       * optimization deduplication
