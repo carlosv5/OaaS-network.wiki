@@ -1,6 +1,6 @@
 #User guide
 ***
-It works like FWaaS. It adds traffic optimization rules supported by SoloWan software.
+It works like FWaaS. It adds traffic optimization rules supported by SoloWAN software.
 
 ##Dashboard:
 1. Create traffic rules. Possible rules are:
