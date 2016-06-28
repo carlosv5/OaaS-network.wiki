@@ -5,8 +5,10 @@
 
 3. [[Installation]] 
 
-4. [[Optimization parameters]] 
+4. [[Script options]] 
 
-5. [[User guide]] 
+5. [[Optimization parameters]] 
 
-6. [[References]] 
+6. [[User guide]] 
+
+7. [[References]] 
