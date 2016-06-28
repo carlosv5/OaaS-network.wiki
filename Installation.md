@@ -6,7 +6,7 @@ To install OaaS:
 
 2. Download code from git repository:
 
-`git clone https://github.com/carlosv5/OaaS-network`
+    `git clone https://github.com/carlosv5/OaaS-network`
 
 3. Add OaaS service plugin in controller node (/etc/neutron/neutron.conf):
 
