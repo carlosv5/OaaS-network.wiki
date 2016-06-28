@@ -10,12 +10,12 @@ To install OaaS:
 
 3. Add OaaS service plugin in controller node (/etc/neutron/neutron.conf):
 
-        service_plugins = other_services,optimizer
+    `service_plugins = other_services,optimizer`
 
 4. Install the optimizer files:
 
-        python script.py -n NODE -i [-r INSTALLPATH]
+    `python script.py -n NODE -i [-r INSTALLPATH]`
 
 5. Change Openstack files to add OaaS:
 
-        python script.py -n NODE 
+    `python script.py -n NODE`
