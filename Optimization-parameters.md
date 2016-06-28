@@ -4,6 +4,9 @@ OaaS adds some parameters to FWaaS existing ones. This parameters are SoloWan co
 * solowan: defines the state of optimization process. 
       * True
       * False
-* localid
-* action
-* num_pkt_cache_size
+* localid: gives an identifier to an optimizer.
+* action: set the action to do
+      * optimization
+      * deduplication
+      * optimization deduplication
+* num_pkt_cache_size: set the hash table max number of packets. Normally: 131072. 
