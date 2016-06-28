@@ -12,11 +12,13 @@ This wiki includes the documentation of the project. The table of contents is th
 
 3. [[Installation]] 
 
-4. [[Optimization parameters]] 
+4. [[Script options]] 
 
-5. [[User guide]] 
+5. [[Optimization parameters]] 
 
-6. [[References]] 
+6. [[User guide]] 
+
+7. [[References]] 
 ***
 
 This is a project developed by Carlos Vega García for his final degree project at UPM.
