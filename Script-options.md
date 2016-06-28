@@ -5,7 +5,10 @@ The installation script has multiple options:
 **Usage:** `script.py [options] `
 
 **Options:**
-  `-h, --help`            Show this help message and exit
+
+  `-h, --help`           
+
+ Show this help message and exit
 
   `-n NODE, --node=NODE`     Node to run on: network or controller
 
