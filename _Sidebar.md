@@ -1,7 +1,7 @@
 #Contents
 1. [[Home]] 
 
-2. [[SoloWan]] 
+2. [[SoloWAN]] 
 
 3. [[Installation]] 
 
