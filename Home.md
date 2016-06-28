@@ -8,6 +8,8 @@ This wiki includes the documentation of the project. The table of contents is th
 
 3. [[Installation]] 
 
-4. [[User guide]] 
+4. [[Optimization parameters]] 
 
-5. [[References]] 
+5. [[User guide]] 
+
+6. [[References]] 
