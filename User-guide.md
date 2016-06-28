@@ -24,13 +24,13 @@ It works like FWaaS. It adds traffic optimization rules supported by SoloWan sof
 ##Command Line:
 These are the CLI commands of OaaS:
 
-* `   optimizer-create`                  Create a optimizer.
+* `   optimizer-create`                  Create an optimizer.
 
 * `   optimizer-delete`                  Delete a given optimizer.
 
 * `   optimizer-list`                    List optimizers that belong to a given tenant.
 
-* `   optimizer-policy-create`           Create a optimizer policy.
+* `   optimizer-policy-create`           Create an optimizer policy.
 
 * `   optimizer-policy-delete`           Delete a given optimizer policy.
 
@@ -44,7 +44,7 @@ These are the CLI commands of OaaS:
 
 * `   optimizer-policy-update`           Update a given optimizer policy.
 
-* `   optimizer-rule-create`             Create a optimizer rule.
+* `   optimizer-rule-create`             Create an optimizer rule.
 
 * `   optimizer-rule-delete`             Delete a given optimizer rule.
 
@@ -56,4 +56,4 @@ These are the CLI commands of OaaS:
 
 * `   optimizer-show`                    Show information of a given optimizer.
 
-* `   >optimizer-update`                  Update a given optimizer.
+* `   >optimizer-update`                 Update a given optimizer.
