@@ -6,11 +6,12 @@ The installation script has multiple options:
 
 **Options:**
 
-  `-h, --help`           
+  * `-h, --help`           
 
  Show this help message and exit
 
-  `-n NODE, --node=NODE`     Node to run on: network or controller
+  * `-n NODE, --node=NODE`     
+Node to run on: network or controller
 
   `-s SERVICE, --service=SERVICE`     Service to run: optimizer or firewall. Default: optimizer
 
