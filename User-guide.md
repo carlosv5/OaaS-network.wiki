@@ -8,7 +8,6 @@ It works like FWaaS. It adds traffic optimization rules supported by SoloWan sof
        2. Optimization rules (optimize)
 
 ![](https://github.com/carlosv5/OaaS-network/blob/master/img_wiki/guia1.png)
-
 2. Create policy with required rules:
 
 ![](https://github.com/carlosv5/OaaS-network/blob/master/img_wiki/guia2.png)
