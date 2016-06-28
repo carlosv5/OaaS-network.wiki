@@ -7,7 +7,7 @@ OaaS adds some parameters to FWaaS existing ones. This parameters are SoloWan co
 
 * **localid**: gives an identifier to an optimizer. It is an IP used to add the accelerator ID into the compressed packets.
 
-* **action**: set the action to do
+* **action**: set the action to do.
       * optimization
       * deduplication
       * optimization deduplication
