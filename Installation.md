@@ -16,6 +16,6 @@ To install OaaS:
 
     `python script.py -n NODE -i [-r INSTALLPATH]`
 
-5. Change Openstack files to add OaaS:
+5. Change Openstack files in order to add OaaS:
 
     `python script.py -n NODE`
