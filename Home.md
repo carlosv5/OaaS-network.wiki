@@ -1,10 +1,10 @@
 # Optimizer as a Service project (OaaS-SoloWan)
 This wiki includes the documentation of the project. The table of contents is the following:
 
-1.[[Home|https://github.com/carlosv5/OaaS-network/wiki/Home]] 
+1.[[Home]] 
 
-2.[[SoloWan|]] 
+2.[[SoloWan]] 
 
-3.[[Instalation|]] 
+3.[[Installation]] 
 
-4.[[References|]] 
+4.[[References]] 
