@@ -1,6 +1,6 @@
 #Optimization parameters
 ***
-OaaS adds to the FWaaS some parameters to the existing ones. These are SoloWan configuration parameters. They have been added in order to provide the user with an easy way to modify them. 
+OaaS adds to the FWaaS some parameters to the existing ones. These are SoloWAN configuration parameters. They have been added in order to provide the user with an easy way to modify them. 
 These parameters are:
 * **solowan**: it defines the state of optimization process. 
       * True
