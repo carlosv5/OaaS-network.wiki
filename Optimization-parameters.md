@@ -13,4 +13,4 @@ These parameters are:
       * deduplication
       * optimization deduplication
 
-* **num_pkt_cache_size**: set the hash table max number of packets. Normally: 131072. This parameter is rounded to the nearest power of 2. 
+* **num_pkt_cache_size**: set the hash table max number of packets. This parameter is rounded to the nearest power of 2. Normally: 131072.
