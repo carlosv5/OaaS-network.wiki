@@ -2,7 +2,7 @@
 ***
 To install OaaS:
 
-1. OpenNOP-SoloWAN must be installed in network node. Follow [[installation guide of SoloWan's project|https://github.com/centeropenmiddleware/solowan/wiki/Installation%20SourceCode]]
+1. OpenNOP-SoloWAN must be installed in network node. Follow [[installation guide of SoloWAN's project|https://github.com/centeropenmiddleware/solowan/wiki/Installation%20SourceCode]]
 
 2. Download code from git repository:
 
