@@ -17,7 +17,7 @@ It works like FWaaS. It adds traffic optimization rules supported by SoloWAN sof
 4. Update optimizer to change the state of optimizer process and its configuration parameters
 
 ![](https://github.com/carlosv5/OaaS-network/blob/master/img_wiki/guia4.png)
-5. Optimizer in active state
+    5. Optimizer in active state
 
 ![](https://github.com/carlosv5/OaaS-network/blob/master/img_wiki/guia5.png)
 ***
