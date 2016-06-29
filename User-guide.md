@@ -56,4 +56,4 @@ These are the CLI commands of OaaS:
 
 * `   optimizer-show`                    Show information of a given optimizer.
 
-* `   >optimizer-update`                 Update a given optimizer.
+* `   optimizer-update`                 Update a given optimizer.
