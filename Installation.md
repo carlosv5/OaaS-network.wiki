@@ -7,6 +7,7 @@ To install OaaS:
 2. Install git
 
     `apt-get update`
+
     `apt-get install git`
 
 3. Download code from git repository:
