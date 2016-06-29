@@ -20,8 +20,8 @@ To install OaaS:
 
 5. Install the optimizer files:
 
-    `python script.py -n NODE -i [-r INSTALLPATH]`
+    `python oaas.py -n NODE -i [-r INSTALLPATH]`
 
 6. Change Openstack files in order to add OaaS:
 
-    `python script.py -n NODE`
+    `python oaas.py -n NODE`
