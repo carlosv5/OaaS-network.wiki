@@ -17,7 +17,7 @@ To install OaaS:
 
 4. Add OaaS service plugin in controller node (/etc/neutron/neutron.conf):
 
-    `service_plugins = other_services, ** optimizer **`
+    `service_plugins = other_services, optimizer`
 
 5. Install the optimizer files:
 
