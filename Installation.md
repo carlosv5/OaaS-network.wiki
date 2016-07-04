@@ -19,10 +19,16 @@ To install OaaS:
 
     `service_plugins = other_services, optimizer`
 
-5. Install the optimizer files:
+5. Check in Horizon that exists the tab _optimizer_
+
+6. Install the optimizer files:
 
     `python oaas.py -n NODE -i [-r INSTALLPATH]`
 
-6. Change Openstack files in order to add OaaS:
+7. Change Openstack files in order to add OaaS:
 
     `python oaas.py -n NODE`
+
+8. If optimizer does not get the state active, restart neutron-l3-agent in network node and delete this optimizer
+
+    `service neutron-l3-agent restart`
