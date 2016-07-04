@@ -37,3 +37,12 @@ To install OaaS:
 9. If optimizer does not get the state active, restart neutron-l3-agent in network node and delete this optimizer
 
     `service neutron-l3-agent restart`
+
+***
+In case you want to reinstall FWaaS service, you have to use the option --service
+
+    `service_plugins = other_services, firewall`
+
+    `python oaas.py -n controller --service firewall`
+
+    `python oaas.py -n network --service firewall`
